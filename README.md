@@ -1,2 +1,2 @@
-# lesson-1
-первый
+Python
+lesson 1
